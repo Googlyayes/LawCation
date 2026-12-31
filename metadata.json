@@ -1,0 +1,6 @@
+{
+  "name": "LawCation",
+  "description": "A calm, humane legal intake and forum-routing guide for India that matches everyday disputes to verified forums without inventing laws.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

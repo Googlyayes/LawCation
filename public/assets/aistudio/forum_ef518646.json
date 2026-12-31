@@ -1,0 +1,446 @@
+[
+  {
+    "id": "bank_grievance_nodal_officer",
+    "forum_name": "Bank Internal Grievance Redressal / Nodal Officer (Principal Nodal Officer / Grievance Redressal Officer)",
+    "category": "banking",
+    "plain_summary": "Your bank's own first-level complaint desk and senior Nodal Officer, which you must contact in writing before escalating a banking or digital-payment dispute to the RBI Ombudsman.",
+    "keywords": [
+      "bank complaint",
+      "nodal officer",
+      "principal nodal officer",
+      "wrong deduction",
+      "failed UPI",
+      "ATM cash not dispensed",
+      "unauthorized transaction",
+      "credit card dispute",
+      "loan charges",
+      "bank grievance"
+    ],
+    "is_binding": false,
+    "binding_label": "Non-binding facilitation",
+    "prerequisite_step": "Gather account/transaction details and raise the complaint with your branch or bank customer-care channel first, then escalate to the bank's designated Nodal Officer / Principal Nodal Officer if unresolved. Obtain a written complaint/acknowledgement number and keep dated proof.",
+    "required_documents": [
+      "Account, card, loan, or UPI/transaction reference number",
+      "Date and amount of disputed transaction or service issue",
+      "Bank statement, SMS/email alert, or receipt screenshot",
+      "Written complaint copy stating the relief requested"
+    ],
+    "limitation_rule": "File with the bank before the underlying limitation period under the Limitation Act, 1963 expires (required for later RB-IOS, 2026 maintainability). Give the bank 30 days—or any higher timeline specified by RBI, NPCI, or Card Network guidelines—from receipt of complaint to respond before escalating to the RBI Ombudsman. Waiting for the bank's reply does NOT automatically pause statutory court or Consumer Commission limitation periods; whether delay qualifies for condonation or Section 14, Limitation Act, 1963 is VERIFY_BEFORE_LAUNCH.",
+    "official_url": "https://www.rbi.org.in/commonman/english/Scripts/CustomerServiceGuidelines.aspx",
+    "helpline": null,
+    "escalation_if_unresolved": "rbi_integrated_ombudsman_cms",
+    "followup_questions": [
+      "Have you already filed a written complaint with your bank and received a complaint/ticket number? (Yes / No)",
+      "Has your bank sent a final reply you disagree with, or have 30 days passed since they received your complaint? (Yes, 30+ days passed / Yes, dissatisfied with reply / No, still waiting)",
+      "Is your dispute with an RBI-regulated bank, NBFC, non-bank wallet/PPI issuer, or credit bureau? (Yes / No / Not sure)"
+    ],
+    "warnings": "Do not try to approach a bank's Internal Ombudsman directly—it reviews complaints internally before the bank rejects them—and do not let bank email threads run past your 2-year Consumer Commission or 90-day Ombudsman window."
+  },
+  {
+    "id": "rbi_integrated_ombudsman_cms",
+    "forum_name": "Reserve Bank - Integrated Ombudsman Scheme, 2026 (RB-IOS, 2026) — Complaint Management System (CMS)",
+    "category": "banking",
+    "plain_summary": "A free, pan-India alternate dispute forum run by the RBI for unresolved deficiency-in-service complaints against covered banks, NBFCs, non-bank PPI issuers, and credit bureaus.",
+    "keywords": [
+      "RBI ombudsman",
+      "CMS portal",
+      "RB-IOS 2026",
+      "banking ombudsman",
+      "bank not replying",
+      "14448",
+      "deficiency in service",
+      "NBFC complaint",
+      "UPI dispute",
+      "credit card ombudsman"
+    ],
+    "is_binding": true,
+    "binding_label": "Binding order",
+    "prerequisite_step": "You MUST first file a written complaint with the concerned Regulated Entity (bank/NBFC/PPI/CIC) before the Limitation Act, 1963 period expires, and either receive an unsatisfactory reply or wait 30 days (or the higher timeline specified by RBI, NPCI, or Card Network guidelines) with no reply. The same grievance must not be pending before any court, tribunal, arbitrator, or consumer commission.",
+    "required_documents": [
+      "Complainant name, mobile number, full postal address, and email (if available)",
+      "Name, branch/location, and address of the Regulated Entity",
+      "Copy of original complaint to the entity, complaint/acknowledgement number, and date",
+      "Copy of the entity's reply (if any)",
+      "Account, card, loan, or transaction details, reference number, and supporting evidence",
+      "Written statement of facts, loss/inconvenience, and relief sought"
+    ],
+    "limitation_rule": "Under RB-IOS, 2026 (in force July 1, 2026), file within 90 days from the date the entity's 30-day (or higher RBI/NPCI/Card Network) response timeline expires, OR within 90 days from the date of the entity's last communication, whichever is later. The initial complaint to the entity must also have been within the Limitation Act, 1963 period. Appeal against an Ombudsman Award: 30 days from receipt (extendable by up to 30 days for sufficient cause). Whether time spent at the RBI Ombudsman pauses court/consumer commission limitation under Section 14, Limitation Act, 1963 is VERIFY_BEFORE_LAUNCH.",
+    "official_url": "https://cms.rbi.org.in",
+    "helpline": "14448",
+    "escalation_if_unresolved": "e_jagriti_consumer_commissions",
+    "followup_questions": [
+      "Did you already complain to the bank/NBFC and wait 30 days (or receive an unsatisfactory reply) within the last 90 days? (Yes / No)",
+      "Is this exact dispute already filed or decided in any Consumer Commission, court, tribunal, or arbitration? (Yes / No)",
+      "Are you claiming consequential loss above ₹30 lakh or mental agony/expenses above ₹3 lakh? (Yes / No / Not sure)"
+    ],
+    "warnings": "There is no fee to file on cms.rbi.org.in (advocates cannot represent you unless the advocate is the aggrieved person). Awards cap consequential loss at ₹30 lakh and harassment/expenses at ₹3 lakh, and take effect only once you submit acceptance within 30 days."
+  },
+  {
+    "id": "national_consumer_helpline_nch",
+    "forum_name": "National Consumer Helpline (NCH) 2.0",
+    "category": "consumer",
+    "plain_summary": "A free, government-run pre-litigation helpline that forwards your consumer complaint to the company or convergence partner to try to get a quick refund, replacement, or resolution without going to court.",
+    "keywords": [
+      "consumer helpline",
+      "NCH",
+      "1915",
+      "1800114000",
+      "online shopping refund",
+      "e-commerce complaint",
+      "defective product",
+      "deficiency in service",
+      "cancelled booking",
+      "company not refunding"
+    ],
+    "is_binding": false,
+    "binding_label": "Non-binding facilitation",
+    "prerequisite_step": "Raise the issue with the seller or service provider first and keep the order/invoice number and their response (or proof of no response) so NCH can route your grievance to the company or convergence partner.",
+    "required_documents": [
+      "Invoice, bill, receipt, or order/booking confirmation",
+      "Proof of payment (UPI/card/bank statement or screenshot)",
+      "Copies of emails, chats, or complaint tickets with the company",
+      "Photos or videos of defective/wrong goods or cancelled service notices"
+    ],
+    "limitation_rule": "No statutory filing deadline is imposed by NCH (it is a pre-litigation facilitation mechanism, not an adjudicatory court). Waiting for a company response on NCH does NOT automatically pause the 2-year limitation period to file before Consumer Commissions under Section 69(1) of the Consumer Protection Act, 2019; whether delay during NCH facilitation qualifies as sufficient cause under Section 69(2) or Section 14, Limitation Act, 1963 is VERIFY_BEFORE_LAUNCH.",
+    "official_url": "https://consumerhelpline.gov.in/",
+    "helpline": "1915",
+    "escalation_if_unresolved": "e_jagriti_consumer_commissions",
+    "followup_questions": [
+      "Is your dispute against a seller, brand, e-commerce app, or service provider for a personal (non-commercial) purchase? (Yes / No)",
+      "Do you prefer to try a quick, free, non-binding resolution with the company before filing a formal legal case? (Yes / No)",
+      "Has nearly 2 years passed since the problem occurred? (Yes — file directly on e-Jagriti / No)"
+    ],
+    "warnings": "NCH cannot pass binding orders, award compensation, or force a company to pay—it only facilitates a pre-litigation response. Call 1915 or 1800 11 4000 (8:00 AM–8:00 PM, daily except national holidays) or WhatsApp/SMS +918800001915, and escalate to e-Jagriti well before your 2-year limit ends."
+  },
+  {
+    "id": "e_jagriti_consumer_commissions",
+    "forum_name": "e-Jagriti — Consumer Disputes Redressal Commissions (District / State / National)",
+    "category": "consumer",
+    "plain_summary": "India's unified, paperless online court portal (replacing e-Daakhil, OCMS, NCDRC CMS, and CONFONET since January 1, 2025) where consumers file formal cases for binding orders before District, State, or National Consumer Commissions.",
+    "keywords": [
+      "e-Jagriti",
+      "e-Daakhil",
+      "consumer court",
+      "consumer commission",
+      "DCDRC",
+      "SCDRC",
+      "NCDRC",
+      "consumer complaint online",
+      "deficiency in service",
+      "unfair trade practice"
+    ],
+    "is_binding": true,
+    "binding_label": "Binding order",
+    "prerequisite_step": "Confirm you are a 'consumer' under Section 2(7) of the Consumer Protection Act, 2019 (goods/services bought for consideration, excluding commercial resale). Select the right tier by value of goods/services PAID as consideration (G.S.R. 912(E), 2021): District (up to ₹50 lakh), State (above ₹50 lakh up to ₹2 crore), National (above ₹2 crore). Register with OTP on e-Jagriti and upload indexed/paginated documents.",
+    "required_documents": [
+      "Written complaint memo stating facts, opposite party details, and relief sought",
+      "Invoice, purchase receipt, agreement, or bank payment proof (showing consideration paid)",
+      "Copies of legal/written notice sent to opposite party and reply (if any)",
+      "Supporting evidence (emails, chats, warranties, medical/defect reports, photos)",
+      "Supporting affidavit and index/pagination (as required on the portal)",
+      "Online fee payment proof (exact amended fee slabs: VERIFY_BEFORE_LAUNCH)"
+    ],
+    "limitation_rule": "Under Section 69(1) of the Consumer Protection Act, 2019, complaints must be filed within 2 years from the date the cause of action arose. Under Section 69(2), a Commission may admit a delayed complaint if sufficient cause is shown (reasons recorded). Filing on e-Jagriti initiates the statutory judicial proceeding itself; exact appellate deadlines across tiers are VERIFY_BEFORE_LAUNCH.",
+    "official_url": "https://e-jagriti.gov.in/",
+    "helpline": null,
+    "escalation_if_unresolved": "Tele-Law 14454 / NALSA 15100 (DLSA)",
+    "followup_questions": [
+      "Are you within 2 years of the date the problem/cause of action arose? (Yes / No — need condonation of delay)",
+      "How much did you actually PAY for the product or service (not the compensation claimed)? (Up to ₹50 lakh -> District / >₹50 lakh to ₹2 crore -> State / >₹2 crore -> National)",
+      "Do you have invoices, payment proof, and written records ready to upload as indexed documents? (Yes / No)"
+    ],
+    "warnings": "e-Jagriti unified and replaced legacy portals including e-Daakhil on January 1, 2025—do not file on old portals. You do not need a lawyer to file, but defective filings must be cured, and exact amended fee slabs and appeal windows should be verified from the official Gazette."
+  },
+  {
+    "id": "cyber_crime_ncrp_1930",
+    "forum_name": "National Cyber Crime Reporting Portal (NCRP) / Citizen Financial Cyber Fraud Reporting and Management System (CFCFRMS) — Helpline 1930",
+    "category": "cybercrime",
+    "plain_summary": "A free, 24x7 Government of India portal and toll-free helpline operated by I4C (MHA) to report all cybercrimes and urgently trigger bank/payment freezes on stolen money in online financial frauds.",
+    "keywords": [
+      "cyber fraud",
+      "online scam",
+      "UPI scam",
+      "money stolen",
+      "phishing",
+      "digital arrest",
+      "bank fraud",
+      "OTP scam",
+      "1930",
+      "hacked account",
+      "deepfake",
+      "online harassment"
+    ],
+    "is_binding": false,
+    "binding_label": "Non-binding facilitation",
+    "prerequisite_step": "Stop communicating with the fraudster, gather transaction details (UTR/reference number, bank/wallet, date, time, amount), and contact your bank/payment provider separately to block compromised cards/channels. Call 1930 immediately during the Golden Hour for financial frauds, then complete the detailed complaint on https://cybercrime.gov.in/ using the SMS acknowledgement number.",
+    "required_documents": [
+      "Transaction ID / UTR number",
+      "Bank, wallet, or merchant name",
+      "Date, time, and amount of transaction",
+      "Screenshots/PDFs of payment receipts, bank statements, chats, emails, SMS, and call logs",
+      "Suspect contact details (phone, email, URL, profile, account number)",
+      "Complainant mobile number and email address"
+    ],
+    "limitation_rule": "No statutory filing deadline is prescribed for reporting cybercrimes on NCRP/1930 in verified .gov.in sources, though immediate reporting during the Golden Hour is critical to hold siphoned funds before withdrawal. Whether waiting on an NCRP/1930 complaint pauses civil court limitation under Indian law is VERIFY_BEFORE_LAUNCH (it is a criminal/police reporting system, not a civil adjudicatory forum).",
+    "official_url": "https://cybercrime.gov.in/",
+    "helpline": "1930",
+    "escalation_if_unresolved": "State/UT Cyber Crime Police Station (FIR/investigation under BNSS), Magistrate Court for release/restoration of frozen funds (Sections 503/504 BNSS), or Tele-Law 14454 / DLSA",
+    "followup_questions": [
+      "Did money leave your bank account, UPI, card, or wallet in an online fraud? (Yes / No)",
+      "Have you already received an acknowledgement number from calling 1930 or filing on cybercrime.gov.in? (Yes / No)",
+      "Is this an urgent active scam where the transaction happened recently (within the last few hours)? (Yes / No)"
+    ],
+    "warnings": "Calling 1930 or filing on NCRP places a temporary hold on suspicious funds under BNSS powers (S. 168 r/w S. 94 and S. 106 BNSS), NOT an automatic refund—getting frozen money restored back to your account typically requires police processing and a court order (e.g., under Sections 503/504 BNSS)."
+  },
+  {
+    "id": "cpgrams",
+    "forum_name": "Centralized Public Grievance Redressal and Monitoring System (CPGRAMS), DARPG",
+    "category": "public_grievance",
+    "plain_summary": "A free central Government of India portal to lodge and track service-delivery or administrative complaints against Central Ministries, Departments, and State/UT public authorities.",
+    "keywords": [
+      "government complaint",
+      "public grievance",
+      "ministry complaint",
+      "pending pension",
+      "passport delay",
+      "PG portal",
+      "CPGRAMS",
+      "DARPG",
+      "government office not responding",
+      "official apathy"
+    ],
+    "is_binding": false,
+    "binding_label": "Non-binding facilitation",
+    "prerequisite_step": "Confirm the issue is NOT excluded (CPGRAMS does not entertain RTI matters, sub-judice/court matters, religious matters, personal/family disputes, or government-employee service matters unless prescribed channels are exhausted). Lodge directly on https://pgportal.gov.in/ (or by post/CSC); email complaints are not entertained.",
+    "required_documents": [
+      "Written description of grievance",
+      "Relevant government department/ministry details",
+      "Supporting orders, application numbers, or correspondence",
+      "Valid mobile number and email ID (for tracking, feedback, and appeal)"
+    ],
+    "limitation_rule": "No statutory deadline to lodge an initial grievance; redressal timeline is 21 days (maximum 3 days for system-identified priority grievances; interim reply/ATR if delayed beyond 21 days). Appeal deadline is 30 days after disposal (available after submitting a dissatisfied/Poor feedback rating; disposed within 30 days). Whether waiting here pauses court limitation under Indian law is VERIFY_BEFORE_LAUNCH (administrative portal, not a judicial proceeding).",
+    "official_url": "https://pgportal.gov.in/",
+    "helpline": null,
+    "escalation_if_unresolved": "Portal Appeal to designated Appellate Authority (within 30 days of disposal), Director of Public Grievances of the concerned Ministry/Department (Wednesday personal hearings), or Tele-Law 14454 / DLSA",
+    "followup_questions": [
+      "Is your complaint against a Central or State/UT government ministry, department, or public authority? (Yes / No)",
+      "Is the matter currently pending in any court or an RTI request? (Yes — excluded from CPGRAMS / No)",
+      "Are you a pensioner with a pension-specific issue? (Yes — use CPENGRAMS at pgportal.gov.in/pension/ or 1800-11-1960 / No — use main CPGRAMS)"
+    ],
+    "warnings": "CPGRAMS is a non-binding administrative tracking portal—it cannot overturn court orders, entertain RTI or sub-judice matters, or award statutory compensation. Email complaints are ignored, and closed grievances cannot be reopened (you must appeal within 30 days or file fresh)."
+  },
+  {
+    "id": "rera",
+    "forum_name": "Real Estate Regulatory Authority (RERA) — State/UT-level Authorities (Real Estate (Regulation and Development) Act, 2016)",
+    "category": "housing",
+    "plain_summary": "A statutory, state-wise real estate regulator and dispute-resolution forum where homebuyers can file binding complaints against builders/promoters or agents for delayed possession, refunds, interest, or Act violations.",
+    "keywords": [
+      "builder delay",
+      "flat possession",
+      "refund from builder",
+      "real estate complaint",
+      "RERA",
+      "homebuyer",
+      "carpet area",
+      "stalled project",
+      "agreement for sale",
+      "delayed handover",
+      "real estate agent"
+    ],
+    "is_binding": true,
+    "binding_label": "Binding order",
+    "prerequisite_step": "Identify the correct State/UT RERA portal where the project is located (there is no single pan-India complaint filing portal; MoHUA hosts a central directory). Verify the project's registration status and prepare the complaint with the state-prescribed form and fee under Section 31(2) of the Act.",
+    "required_documents": [
+      "Agreement for Sale / Allotment Letter",
+      "Payment receipts / bank transfer proofs",
+      "Project RERA registration number (if registered)",
+      "Correspondence/demand notices with promoter/builder",
+      "State-prescribed complaint form and filing fee"
+    ],
+    "limitation_rule": "No limitation period is prescribed for filing a complaint under Section 31(1) of the RERA Act, 2016 (UP REAT orders confirm Limitation Act, 1963 does not apply to Section 31 complaints). Appeal to Real Estate Appellate Tribunal (Section 44(2)): 60 days from receipt of order (condonable for sufficient cause). High Court appeal (Section 58) exact statutory proviso text: VERIFY_BEFORE_LAUNCH. Civil courts are barred under Section 79 for matters within RERA/REAT jurisdiction; whether waiting pauses parallel forum limitation is VERIFY_BEFORE_LAUNCH.",
+    "official_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+    "helpline": null,
+    "escalation_if_unresolved": "State Real Estate Appellate Tribunal (REAT) under Section 44 (within 60 days), then concerned High Court under Section 58, or Tele-Law 14454 / DLSA",
+    "followup_questions": [
+      "Which State or Union Territory is your real estate project located in? (Routes to the state-wise RERA portal)",
+      "Is your dispute about delayed possession, refund/interest, construction defects, or an unregistered project/agent? (Yes / Multiple-choice)",
+      "Are you filing a fresh complaint or appealing an existing RERA order? (Fresh complaint / Appeal — 60-day REAT deadline applies)"
+    ],
+    "warnings": "RERA operates through state-wise portals rather than one central filing desk (the MoHUA URL is a central directory linking 25 active State/UT portals). Filing formats, fees, and enforcement vary by State/UT, and Section 79 bars civil courts from matters RERA/REAT can decide."
+  },
+  {
+    "id": "lok_adalat_nalsa_pre_litigation",
+    "forum_name": "Lok Adalat / NALSA Pre-Litigation (including Permanent Lok Adalat for Public Utility Services)",
+    "category": "adr",
+    "plain_summary": "A free, court-backed settlement forum where a judge and panel help both sides compromise amicably without court fees, issuing a final civil-court-equivalent award.",
+    "keywords": [
+      "lok adalat",
+      "national lok adalat",
+      "permanent lok adalat",
+      "nalsa",
+      "dlsa",
+      "pre-litigation",
+      "bank loan settlement",
+      "electricity bill dispute",
+      "traffic challan",
+      "insurance claim",
+      "mutual compromise",
+      "free legal aid"
+    ],
+    "is_binding": true,
+    "binding_label": "Binding order",
+    "prerequisite_step": "Dispute must either be pending in court (referred to Lok Adalat) or eligible for pre-litigation settlement—submit a pre-litigation application to your nearest District Legal Services Authority (DLSA), State Legal Services Authority (SLSA), or Taluk Legal Services Committee (TLSC) so notice can be issued to the other party. Excludes divorce matters and non-compoundable criminal offences.",
+    "required_documents": [
+      "VERIFY_BEFORE_LAUNCH (no single universal checklist published on nalsa.gov.in/lok-adalats/; confirm ID proof, written application, and dispute/bill/court papers with local DLSA)"
+    ],
+    "limitation_rule": "No separate filing deadline for pre-litigation applications beyond the underlying dispute's legal limitation period. Whether waiting in voluntary pre-litigation Lok Adalat pauses court limitation is VERIFY_BEFORE_LAUNCH.",
+    "official_url": "https://nalsa.gov.in/lok-adalats/",
+    "helpline": "15100",
+    "escalation_if_unresolved": "Regular court of appropriate jurisdiction (right to litigate preserved if no settlement is reached), or Tele-Law 14454 / DLSA",
+    "followup_questions": [
+      "Is your dispute already pending in a court, or is it a pre-litigation dispute (bank loan, utility bill, insurance claim)?",
+      "Are you willing to settle by mutual compromise—or does it involve a Public Utility Service (power, water, transport, telecom, postal) where Permanent Lok Adalat can decide?",
+      "Does your matter involve divorce or a non-compoundable criminal offence? (If yes, Lok Adalat has no jurisdiction)"
+    ],
+    "warnings": "Once a Lok Adalat award is passed by compromise under Section 21 of the Legal Services Authorities Act, 1987, NO appeal lies to any court—verify every term before signing. Also note NALSA's own pages list conflicting Permanent Lok Adalat monetary caps (₹10 lakh vs. ₹1 crore); confirm your state limit before filing."
+  },
+  {
+    "id": "state_human_rights_commissions",
+    "forum_name": "State Human Rights Commissions (SHRCs) — Central HRCNet Portal & State Commissions",
+    "category": "human_rights",
+    "plain_summary": "Independent statutory commissions that inquire free of cost into human rights violations—or negligence in preventing them—by public servants, and recommend relief or action to the government.",
+    "keywords": [
+      "human rights",
+      "shrc",
+      "nhrc",
+      "hrcnet",
+      "police brutality",
+      "custodial torture",
+      "illegal arrest",
+      "false case",
+      "lockup death",
+      "prisoner rights",
+      "public servant negligence",
+      "state human rights commission"
+    ],
+    "is_binding": false,
+    "binding_label": "Non-binding facilitation",
+    "prerequisite_step": "Ensure the incident involves a human rights violation or negligence by a public servant, is NOT sub-judice (pending before any court), is NOT a service matter, and is NOT anonymous. Register online on HRCNet (23 SHRCs onboarded directly; non-HRCNet states use state-wise portals listed on https://nhrc.nic.in/about-us/state-commission) using mobile OTP verification, or submit via post/email/in-person/CSC.",
+    "required_documents": [
+      "Mobile number (for OTP verification on HRCNet)",
+      "Complainant and victim full details (name, address, district, state)",
+      "Incident details (date, place, category, description)",
+      "Name and designation of the public servant involved",
+      "Prayer / relief sought",
+      "Supporting evidence/documents (PDF only for online upload)"
+    ],
+    "limitation_rule": "Complaints about events occurring MORE THAN 1 YEAR prior to filing are ordinarily not entertained under Section 36(2) of the Protection of Human Rights Act, 1993. Governments must respond within 1 month (general) or 3 months (armed forces). Waiting here does NOT pause statutory deadlines for civil suits, writs, or criminal proceedings (case-specific Section 14 Limitation Act arguments: VERIFY_BEFORE_LAUNCH).",
+    "official_url": "https://www.hrcnet.nic.in/HRCNet/public/webcomplaint.aspx",
+    "helpline": "14433",
+    "escalation_if_unresolved": "High Court (Article 226) or Supreme Court (Article 32) for binding writs/compensation, or Tele-Law 14454 / NALSA 15100 (DLSA)",
+    "followup_questions": [
+      "Did the incident happen within the last 1 year? (Yes / No)",
+      "Does it involve a public servant (e.g., police, jail, government official) violating rights or failing to prevent harm—rather than a private or employment service dispute? (Yes / No)",
+      "Is the same matter currently pending before any court? (Yes — excluded / No)"
+    ],
+    "warnings": "NHRC and SHRCs issue recommendations rather than binding court decrees, cannot entertain sub-judice matters or incidents older than 1 year, and central helpline 14433 covers NHRC (state-specific SHRC portals/helplines outside HRCNet vary—see nhrc.nic.in/about-us/state-commission)."
+  },
+  {
+    "id": "labour_commissioner_samadhan",
+    "forum_name": "Labour Commissioner / SAMADHAN Portal 2.0 (Ministry of Labour & Employment)",
+    "category": "labour",
+    "plain_summary": "The government's online portal for filing and tracking workplace disputes—such as unpaid wages, illegal termination, gratuity, bonus, or maternity claims—with Conciliation Officers / Labour Commissioners.",
+    "keywords": [
+      "labour commissioner",
+      "samadhan",
+      "samadhan 2.0",
+      "unpaid salary",
+      "wrongful termination",
+      "fired illegally",
+      "gratuity claim",
+      "overtime",
+      "bonus",
+      "maternity benefit",
+      "unauthorized deduction",
+      "industrial dispute",
+      "labour court"
+    ],
+    "is_binding": false,
+    "binding_label": "Non-binding facilitation",
+    "prerequisite_step": "Register on SAMADHAN 2.0 (mobile/email OTP) or via the UMANG app, and verify whether your employer falls under Central Government jurisdiction (railways, banks, mines, major ports, central PSUs) or State/UT Labour Department jurisdiction.",
+    "required_documents": [
+      "Mobile number and email (for OTP registration/login)",
+      "Employer name, address, and establishment details (LIN if known)",
+      "Employment proof and claim details (appointment letter, payslips, bank statements, termination notice — exact authenticated upload list: VERIFY_BEFORE_LAUNCH)"
+    ],
+    "limitation_rule": "Under India's Labour Codes (effective Nov 21, 2025): individual industrial disputes/conciliation under the Industrial Relations Code, 2020 (Section 53) are barred after 2 years from when the dispute arises (conciliation report normally within 45 days; 14 days for strike/lockout notice; apply to Industrial Tribunal within 90 days of failure report). Wage/dues claims under Code on Wages, 2019 (Section 45(6)): 3 years (condonable for sufficient cause). Whether conciliation pauses general civil-court limitation is VERIFY_BEFORE_LAUNCH.",
+    "official_url": "https://apps.labour.gov.in/state-samadhan/",
+    "helpline": null,
+    "escalation_if_unresolved": "Industrial Tribunal (within 90 days of receiving conciliation failure report under IR Code, 2020 s. 53(6)), or Tele-Law 14454 / NALSA 15100 (DLSA)",
+    "followup_questions": [
+      "What type of workplace issue is it—unpaid wages/bonus/gratuity, or illegal termination/retrenchment/lay-off?",
+      "Is your employer a Central-controlled establishment (bank, railway, mine, central PSU) or a private/state-regulated company?",
+      "Did the termination/dispute happen within the last 2 years (or unpaid wage claim within 3 years)?"
+    ],
+    "warnings": "India's four Labour Codes took effect on November 21, 2025, reducing the individual industrial dispute deadline to 2 years (from 3 years). Also, SAMADHAN 2.0 for States currently lists the 8 UTs—verify whether your State Labour Department operates its own separate state portal and confirm toll-free support (UMANG lists landline 011-23354722 only)."
+  },
+  {
+    "id": "census_2027_languages_placeholder",
+    "forum_name": "PLACEHOLDER — Full Language List (Pending Census 2027 Data)",
+    "category": "public_grievance",
+    "plain_summary": "Placeholder entry reserving space in LawCation for the complete multilingual intake language list once official Census 2027 language data is published.",
+    "keywords": [
+      "placeholder",
+      "census 2027",
+      "languages",
+      "multilingual",
+      "regional language",
+      "future expansion"
+    ],
+    "is_binding": false,
+    "binding_label": "Non-binding facilitation",
+    "prerequisite_step": "VERIFY_BEFORE_LAUNCH — Wait for official Census 2027 linguistic publication from the Office of the Registrar General & Census Commissioner, India before populating language routing codes and UI translations.",
+    "required_documents": [
+      "VERIFY_BEFORE_LAUNCH — Official Census 2027 language distribution dataset"
+    ],
+    "limitation_rule": "VERIFY_BEFORE_LAUNCH — Not an adjudicatory forum; placeholder for future multilingual coverage expansion.",
+    "official_url": "VERIFY_BEFORE_LAUNCH",
+    "helpline": null,
+    "escalation_if_unresolved": "Tele-Law 14454 / NALSA 15100 (DLSA)",
+    "followup_questions": [
+      "Placeholder: Which scheduled or non-scheduled regional language does the citizen prefer for legal intake?",
+      "Placeholder: Should this query fall back to English or Hindi until Census 2027 language packs are added?"
+    ],
+    "warnings": "Future-expansion placeholder only—do NOT display as an active dispute-resolution forum to end users."
+  },
+  {
+    "id": "state_statutes_placeholder",
+    "forum_name": "PLACEHOLDER — State-Specific Tribunals and Local Statutes",
+    "category": "adr",
+    "plain_summary": "Placeholder entry reserving space in LawCation for state-specific tribunals, local land/tenancy/municipal courts, and state-amended statutes across India's 28 States and 8 Union Territories.",
+    "keywords": [
+      "placeholder",
+      "state tribunals",
+      "local statutes",
+      "tenancy court",
+      "rent control",
+      "revenue court",
+      "future expansion"
+    ],
+    "is_binding": false,
+    "binding_label": "Non-binding facilitation",
+    "prerequisite_step": "VERIFY_BEFORE_LAUNCH — Audit and verify individual state-level tribunals (e.g., Rent Authorities, Land/Revenue Courts, State Administrative Tribunals, Lokayuktas, and State Labour portals) along with their local limitation rules and official .gov.in URLs before enabling.",
+    "required_documents": [
+      "VERIFY_BEFORE_LAUNCH — State-specific statutory rulebooks and official portal URL audits"
+    ],
+    "limitation_rule": "VERIFY_BEFORE_LAUNCH — Limitation periods and tolling rules vary heavily by state statute and must be verified per State/UT.",
+    "official_url": "VERIFY_BEFORE_LAUNCH",
+    "helpline": null,
+    "escalation_if_unresolved": "Tele-Law 14454 / NALSA 15100 (DLSA)",
+    "followup_questions": [
+      "Placeholder: Which State or Union Territory did the dispute arise in?",
+      "Placeholder: Does this dispute fall under a state-specific law (e.g., Rent Control, Land Revenue, Co-operative Societies, or Municipal Act)?"
+    ],
+    "warnings": "Future-expansion placeholder only—do NOT display as an active dispute-resolution forum to end users."
+  }
+]
